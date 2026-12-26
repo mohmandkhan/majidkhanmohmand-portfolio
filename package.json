@@ -4,7 +4,7 @@
   "version": "3.0.0",
   "description": "majidkhanmohmand.com \u2014 Majid Khan Mohmand portfolio (static redesign, 2026-12-17)",
   "scripts": {
-    "build": "mkdir -p out && cp index.html out/index.html",
+    "build": "mkdir -p out && cp index.html out/index.html && cp press.html out/press.html",
     "dev": "python3 -m http.server 3260"
   }
 }

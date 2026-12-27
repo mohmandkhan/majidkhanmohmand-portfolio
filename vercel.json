@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo 'static site, no install'",
-  "buildCommand": "mkdir -p out && cp index.html out/index.html && cp press.html out/press.html",
+  "buildCommand": "mkdir -p out && cp index.html out/index.html && cp press.html out/press.html && cp 404.html out/404.html && cp robots.txt out/robots.txt && cp sitemap.xml out/sitemap.xml && cp llms.txt out/llms.txt && base64 -d profile.jpg.b64 > out/profile.jpg",
   "outputDirectory": "out",
   "cleanUrls": true,
   "headers": [

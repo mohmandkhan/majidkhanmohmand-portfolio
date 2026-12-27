@@ -1,0 +1,21 @@
+# Majid Khan Mohmand
+
+> Technical founder and senior full-stack and cloud engineer. 12+ years, 150+ projects, ~80 live applications operated with LLM agents under designed oversight. Based in Italy, remote worldwide.
+
+## Pages
+
+- [Home](https://www.majidkhanmohmand.com/): Portfolio — oversight work, products, media, channels, skills, education, CV summary, FAQ and contact.
+- [Press](https://www.majidkhanmohmand.com/press): Press page for journalists and podcast hosts — short and full bios, expert topics, contact and proof.
+
+## Key facts
+
+- Co-founder of StoresWiki LLC; former Aller Media senior developer.
+- Builds production software end to end; LLM coding agents do much of the implementation under his direction.
+- Oversight method: verification with positive and negative controls, guards on irreversible actions, least-privilege credentials and context budgets.
+- Expert topics: AI coding agents in production, LLM agent oversight and verification, SaaS and cloud architecture, workflow automation, media technology.
+
+## Profiles
+
+- GitHub: https://github.com/mohmandkhan
+- LinkedIn: https://www.linkedin.com/in/majidkhanmohmand
+- YouTube: https://www.youtube.com/@majidmohmand

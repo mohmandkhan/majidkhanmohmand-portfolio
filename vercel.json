@@ -43,7 +43,15 @@
       "destination": "/api/gone"
     },
     {
+      "source": "/work/",
+      "destination": "/api/gone"
+    },
+    {
       "source": "/work/:path*",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/work/:path*/",
       "destination": "/api/gone"
     }
   ]

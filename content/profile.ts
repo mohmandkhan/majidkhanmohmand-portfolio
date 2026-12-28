@@ -242,7 +242,6 @@ export const communities = [
   ] },
   { group: 'Pakistan', items: [
     { name: 'Batman Pakistan', url: 'https://whatsapp.com/channel/0029VatthhYBqbr4Sx3Erf1L' },
-    { name: 'MonsterTools', url: 'https://whatsapp.com/channel/0029VayIHbs7oQhUO9IsHM00' },
     { name: 'Secret Pakistan', url: 'https://whatsapp.com/channel/0029Vauzcbo90x2zsSZUyK1M' },
     { name: 'DALLHAM AI Pakistan', url: 'https://whatsapp.com/channel/0029VauFrN7DJ6HAJwAla73z' },
   ] },

@@ -119,7 +119,7 @@ SUMMARY = {
 NO_SHOT = {"storeswiki-grocery", "storeswiki-mart", "storeswiki-restaurant", "storeswiki-services", "storeswiki-store", "snapreels"}
 
 CATEGORY = [  # host pattern → category, for what IN_HOUSE does not decide
-    (r"66audit|seo\.codeengineers|rankai|luminaseo|monstertools", "Marketing & SEO"),
+    (r"66audit|seo\.codeengineers|rankai|luminaseo", "Marketing & SEO"),
     (r"whatsapp|whatsaas|whatscrm|zender|pitchbar|stackposts", "Messaging, CRM & social"),
     (r"intellicall|agentlabs|ai\.autogineer|krikkit|nexai|marketstudio\.dev|dallham|davinci|mydzine|aitools|tools\.tennet|claw\.|webby|appforge|claude(ads|blog|seo)", "AI agents & automation"),
     (r"viser|opencut|reels\.", "Content & video"),

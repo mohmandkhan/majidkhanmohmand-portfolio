@@ -958,28 +958,6 @@
   "phone": "/shots/phone/luminaseo.webp"
  },
  {
-  "slug": "monster-tools",
-  "name": "Monster Tools",
-  "host": "monstertools.cabscloud.com",
-  "url": "https://monstertools.cabscloud.com/",
-  "brand": "CabsCloud",
-  "kind": "operated",
-  "category": "Marketing & SEO",
-  "summary": "An all-in-one platform of 150+ online utilities — SEO analysis, text and image tools, converters and developer helpers.",
-  "description": "Monster Tools is an all-in-one platform of 150+ online utilities — SEO analysis, text and image tools, converters and developer helpers. Fast to use, free to start, no install required.",
-  "steps": [],
-  "benefits": [
-   "Text Analysis Tools",
-   "Online PDF Tools",
-   "Keywords Tools",
-   "Website Tracking Tools"
-  ],
-  "stack": [],
-  "launcher": null,
-  "shot": "/shots/monster-tools.webp",
-  "phone": "/shots/phone/monster-tools.webp"
- },
- {
   "slug": "mydzine",
   "name": "MyDzine",
   "host": "mydzine.cabscloud.com",
